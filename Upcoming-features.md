@@ -34,6 +34,7 @@
 <b> <H3>User Interface Update 2 </H3></b> 
 * Choose between two alternative UI layouts
 * Choose your own color scheme
+* Choose your own avatar
 * Choose your own icons
 * Reset to default
 * Delete a playlist or a singular video or audio from it
