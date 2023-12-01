@@ -8,6 +8,4 @@
 ***
 <H2> DOWNLOAD </H2>
 To download do one of these-
-1. Install this github repository <br>
-
-[Version 1](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/tree/56efafcf3fafbdcbab74606fa9520b2dcb4c9c78)
+1. Install this github repository[Version 1](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/tree/56efafcf3fafbdcbab74606fa9520b2dcb4c9c78)<br>
