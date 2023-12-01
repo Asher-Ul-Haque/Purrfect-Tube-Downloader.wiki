@@ -3,9 +3,19 @@
 ***
 
 <i>Last Updated: 1 December 2023 </i>
+<br>
+<i>App version: 1</i>
+
+***
+
+<H2><b> The app can do the following </b></H2>
+1. It can take a <b>link</b> and download the <b>best video+audio</b> stream in a directory called downloads.<br>
+2. You can switch between <b>light mode</b> and <b>dark mode</b><br>
+3. You can see the <b>current status</b> of the app in the status bar below<br>
 
 <H3> What you see when you run the app-</H3>
-<img width="482" alt="image" src="https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/c6148dca-da1c-4b12-956c-2b0584f5cfa7"><br>
+<img width="482" alt="image" src="https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/148fa717-e0cf-4e41-b8f4-b0de73bb7bef">
+
 
 * On the top left, we see the cat mascot. She blinks ever so often. <b>Clicking</b> on her <b>restarts</b> the app.
 * On the top centre, we see the title, which is also animated when the app loads.
