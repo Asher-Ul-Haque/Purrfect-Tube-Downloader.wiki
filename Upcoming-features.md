@@ -2,12 +2,20 @@
 
 ***
 
-<i>Please note that these are not necessarily in order</i><br>
-
-<b> <H3>Download Customization Update 1 </H3></b> 
-* Ability to choose download format (Video+Audio, Video, Audio) and download resolution (not for audio) before you download
-* Cancel a download while it is happening. 
-* Ability to view the download progress
+<i>Features Coming in Version 2 (Download Customization Update 1)</i>
+* The search bar and magnifying glass will exchange their positions
+* The status bar will lose its foreground colour. 
+* The status bar has a new text for thumbnails that was not found. 
+* There is a sliding animation panel which has <br>
+a) The thumbnail <br>
+b) The video title <br>
+c) The views <br>
+d) The duration <br>
+e) The author <br>
+f) One drop-down menu has download type (Video+Audio, Video, Audio) <br>
+g) One drop-down menu has resolution <br>
+h) A download button <br>
+* The download button switches to a cancel button and reveals a progress bar
 
 <b> <H3>Status Bar Update</H3></b> 
 * The status bar shows the progress of the video, allowing you to go away and download another video while this one is downloading
