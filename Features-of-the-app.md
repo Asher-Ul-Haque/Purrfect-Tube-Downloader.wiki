@@ -12,6 +12,8 @@
 1. It can take a <b>link</b> and download the <b>best video+audio</b> stream in a directory called downloads.<br>
 2. You can switch between <b>light mode</b> and <b>dark mode</b><br>
 3. You can see the <b>current status</b> of the app in the status bar below<br>
+4. You cannot download playlists or channels<br>
+5. Shorts might have problems downloading.
 
 <H3> What you see when you run the app-</H3>
 <img width="482" alt="image" src="https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/148fa717-e0cf-4e41-b8f4-b0de73bb7bef">
