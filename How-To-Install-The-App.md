@@ -2,7 +2,7 @@
 
 ***
 
-<i>Last updated: 1 December 2023 </i><br>
+<i>Last updated: 2 December 2023 </i><br>
 <i>App version: 1</i>
 
 ***
@@ -31,14 +31,14 @@ To download, do one of these-
 
 
 <H3><b>Windows</b></H3>
-`pip install customtkinter Pillow`
+`pip install customtkinter Pillow pytube requests`
 
 <H3><b>Mac</b></H3>
-`pip3 install customtkinter Pillow`
+`pip3 install customtkinter Pillow pytube requests`
 
 <H3><b>Linux</b></H3>
 <i>Do you even need this bro</i><br>
-`pip3 install customtkinter Pillow`
+`pip3 install customtkinter Pillow pytube requests`
 
 
 ***
