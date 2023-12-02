@@ -17,6 +17,12 @@ g) One drop-down menu has resolution <br>
 h) A download button <br>
 * The download button switches to a cancel button and reveals a progress bar
 
+<b><H3>Search Bar Update</H3></b>
+* The search bar will now also be a proper search engine. You can now search for videos directly instead of having to paste their URL
+* This should solve the problem of the shorts.
+* A separate slide panel would come up with all the search results. Pressing on a video will take you to the video slide panel.
+
+
 <b> <H3>Status Bar Update</H3></b> 
 * The status bar shows the progress of the video, allowing you to go away and download another video while this one is downloading
 * Possible status bar rework to make it more aesthetic
@@ -32,7 +38,7 @@ h) A download button <br>
 * Ability to create as many accounts as liked
 * Add a sliding sidebar for account details
 
-<b> <H3>Download Customization Update 2 </H3></b> 
+<b> <H3>Download Customization Update 3</H3></b> 
 * Ability to choose a download location
 * Ability to store videos or audios in a playlist (You cant store videos and audios in the same playlist)
 * Ability to download playlists and channels
