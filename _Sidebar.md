@@ -1,5 +1,9 @@
 <H1><b> INDEX </b></H1>
 
+***
+
+<H2>
+
 * [App Features](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/Features-of-the-app)
 
 * [Installation Guide](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/How-To-Install-The-App)
@@ -14,3 +18,4 @@
   * Backend
     * [class YoutubeObject](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/Documentation:-Backend-YoutubeObject)
     * [class YoutubeStream](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/Documentation:-Backend-YoutubeStream)
+</H2>
