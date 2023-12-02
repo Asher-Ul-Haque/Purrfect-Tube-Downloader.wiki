@@ -59,4 +59,5 @@
 ***
 
 <H2><b>Example Usage</b></H2>
+
 `videoStream = YoutubeStream(video.best, downloadDirectory).download()`
