@@ -49,3 +49,8 @@
     7. animate: this animates the widget and takes care of animateY and animateX itself.
     8. getRelPos: returns the relative position of the widget with respect to its master
 
+***
+
+<H2><b>Example Usage</b></H2>
+
+`urlPanel=AnimatedSlidePanel(root, 1, 0.4)`
