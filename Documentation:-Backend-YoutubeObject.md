@@ -15,6 +15,7 @@
   3. os
 
 * This was used as a helper class (I don't know the proper term) for class [YoutubeStream](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/_new).
+
 * Please note that this was not optimised for general use but for this app. Although optimisation for general use shouldn't take more than 5 minutes of coding.
 
 ***
