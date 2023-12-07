@@ -34,6 +34,7 @@ h) A download button <br>
 <b> <H3>User Interface Update 1 </H3></b> 
 * Ability to create an account. The first screen will be sign in screen
 * Ability to continue as a guest, no need to make an account.
+* Save memory and search history
 * Making an account will be important for download customization update 2
 * Ability to create as many accounts as liked
 * Add a sliding sidebar for account details
