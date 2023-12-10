@@ -2,22 +2,6 @@
 
 ***
 
-<i>Features Coming in Version 2 (Download Customization Update 1)</i>
-* The search bar and magnifying glass will exchange their positions
-* The status bar will lose its foreground colour. 
-* The status bar has a new text for thumbnails that was not found. 
-* There is a sliding animation panel which has <br>
-a) The thumbnail <br>
-b) The video title <br>
-c) The views <br>
-d) The duration <br>
-e) The author <br>
-f) One drop-down menu has download type (Video+Audio, Video, Audio) <br>
-g) One drop-down menu has resolution <br>
-h) A download button <br>
-* The download button switches to a cancel button and reveals a progress bar
-* The main script when the app is downloaded will be a run_me file. This run_me file will automatically create a desktop shortcut for the app. The shortcut is automatically placed on the desktop and can later be placed anywhere. This will work on both MAC and windows
-
 <b><H3>Search Bar Update</H3></b>
 * The search bar will now also be a proper search engine. You can now search for videos directly instead of having to paste their URL
 * This should solve the problem of the shorts.
