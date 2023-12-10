@@ -16,15 +16,17 @@ To download, do one of these-
 
 2. Or download this GitHub repository: [v2 GitHub repo](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader)
 
-3. Or clone the repository with the following command (This assumes basic git knowledge):
+3. Or clone the repository with the following command (This assumes basic git knowledge):<br>
 `git clone https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader.git`
 ***
 
 <H2> INSTALLATION </H2>
-1. Unzip the folder<br>
-2. Find the file install.py
-3. Run that file
-***
+
+1. Unzip the folder
+
+2. Find the file install.py 
+
+3. Run it
 
 
 
