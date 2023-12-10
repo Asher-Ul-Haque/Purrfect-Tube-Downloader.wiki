@@ -11,8 +11,8 @@
 To download, do one of these-
 
 
-1. Download this zip file: 
-[PurrfectTube.zip](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/files/13626987/PurrfectTube.zip)
+1. Download this zip file: [PurrfectTube.zip](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/files/13627052/PurrfectTube.zip)
+
 
 
 2. Or download this GitHub repository: [v2 GitHub repo](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader)
