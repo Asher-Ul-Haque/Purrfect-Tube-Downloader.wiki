@@ -1,7 +1,11 @@
 <H1><b><center>WELCOME TO PURRFECT TUBE WIKI</center></b></H1>
 
 ***
-<H2>UPDATE!!! VERSION 2: WHAT'S NEW</H2>
+
+<H2>UPDATE!!! VERSION 2: WHAT'S NEW?</H2>
+
+![download_button](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/8279a0ab-1240-406a-9078-d871b621aa70)
+
 <H3>
 
 * Now install very easily for both Mac and Windows. See [Installation Guide](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/How-To-Install-The-App)
