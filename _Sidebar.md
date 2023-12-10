@@ -6,6 +6,8 @@
 
 * [App Features](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/Features-of-the-app)
 
+* [[Video Installation and Use Guide]](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/VIDEO-USAGE-TUTORIAL)
+
 * [Installation Guide](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/How-To-Install-The-App)
 
 * [Upcoming Features](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/Upcoming-features)
