@@ -1,4 +1,5 @@
 <H1><b> HOW TO DOWNLOAD AND INSTALL THE APP </b></H1>
+<i><b> This requires that your device has python installed in it </b></i>
 
 ***
 
