@@ -17,7 +17,7 @@ To download, do one of these-
 
 
 
-2. Or download this GitHub repository: [v2 GitHub repo](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader)
+2. Or download this GitHub repository: [v2 GitHub repo](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/archive/refs/heads/main.zip)
 
 3. Or clone the repository with the following command (This assumes basic git knowledge):<br>
 `git clone https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader.git`
