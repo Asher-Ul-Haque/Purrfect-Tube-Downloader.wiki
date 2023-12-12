@@ -7,31 +7,22 @@
 * This should solve the problem of the shorts.
 * A separate slide panel would come up with all the search results. Pressing on a video will take you to the video slide panel.
 
-
-<b> <H3>Status Bar Update</H3></b> 
-* The status bar shows the progress of the video, allowing you to go away and download another video while this one is downloading
-* Possible status bar rework to make it more aesthetic
-
-<b> <H3>Download Customization Update 2 </H3></b> 
-* Ability to download playlists and channels
-* Ability to choose a download location
-
-<b> <H3>User Interface Update 1 </H3></b> 
+<b> <H3>User Interface Update</H3></b> 
 * Ability to create an account. The first screen will be sign in screen
-* Ability to continue as a guest, no need to make an account.
+* Ability to continue as a guest; no need to make an account.
 * Save memory and search history
 * Making an account will be important for download customization update 2
 * Ability to create as many accounts as liked
 * Add a sliding sidebar for account details
 
-<b> <H3>Download Customization Update 3</H3></b> 
-* Ability to choose a download location
-* Ability to store videos or audios in a playlist (You cant store videos and audios in the same playlist)
+<b> <H3>Download Customization Update</H3></b> 
+* Ability to download playlists and channels
+* Ability to store videos or audio in a playlist (You cant store videos and audios in the same playlist)
 * Ability to download playlists and channels
 * Ability to merge a whole playlist in one big file.
 * Merging allows you to shuffle if you like. This will be useful for audio playlists or video playlists of cartoons or shows. (Tom and Jerry here I come)
 
-<b> <H3>User Interface Update 2 </H3></b> 
+<b> <H3>User Interface Update</H3></b> 
 * Choose between two alternative UI layouts
 * Choose your own color scheme
 * Choose your own avatar
