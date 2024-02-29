@@ -2,35 +2,46 @@
 
 ***
 
-<b><H3>Search Bar Update</H3></b>
-* The search bar will now also be a proper search engine. You can now search for videos directly instead of having to paste their URL
-* This should solve the problem of the shorts.
-* A separate slide panel would come up with all the search results. Pressing on a video will take you to the video slide panel.
+<H3><b> Core enhancements- </b></H3>
 
-<b> <H3>User Interface Update</H3></b> 
-* Ability to create an account. The first screen will be sign in screen
-* Ability to continue as a guest; no need to make an account.
-* Save memory and search history
-* Making an account will be important for download customization update 2
-* Ability to create as many accounts as liked
-* Add a sliding sidebar for account details
+<H3><i> GUI </i>
 
-<b> <H3>Download Customization Update</H3></b> 
-* Ability to download playlists and channels
-* Ability to store videos or audio in a playlist (You cant store videos and audios in the same playlist)
-* Ability to download playlists and channels
-* Ability to merge a whole playlist in one big file.
-* Merging allows you to shuffle if you like. This will be useful for audio playlists or video playlists of cartoons or shows. (Tom and Jerry here I come)
+![gui](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/b3f2048b-107a-406b-958d-6b1832629f95)
 
-<b> <H3>User Interface Update</H3></b> 
-* Choose between two alternative UI layouts
-* Choose your own color scheme
-* Choose your own avatar
-* Choose your own icons
-* Reset to default
-* Delete a playlist or a singular video or audio from it
+* The game engine will have a simple and intuitive clean UI.
+* Customizable themes and Layout system for easy arrangement.
 
+</H3>  
+
+<H3><i> Sound System </i>
+
+![sound](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/0393c50a-14e3-4db6-9061-a6febc6b9cc6)
+
+* Loading and playing sounds
+* Sound mixing and editing
+
+</H3>  
+
+<H3><i> Networking System </i>
+
+![internet](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/14eecb0d-a9f6-4558-a54f-3520cde421b2)
+
+* Reliable and low-latency communication protocols (TCP, UDP)
+* Matchmaking systems to connect players with good ping
+* Player state synchronization for smooth gameplay.
+
+</H3>  
+
+<H3><i> Scratch like Scripting System </i>
+
+![scratch](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/9c8100a2-3443-4175-b67e-a1e8306668c6)
+
+* Choose the scratch-like system for coding your games
+* Or use the more powerful raw C coding system.
+
+</H3>
+  
 ***
-![download_button](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/assets/147892995/a7d38274-6cf9-4ed1-b28d-c540f849f67a)
+
 
 <H1><b>IF YOU HAVE ANY SUGGESTIONS, PLEASE ADD THEM IN THE ISSUES SECTION OR REACH OUT TO ME</b></H1>
